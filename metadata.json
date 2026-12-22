@@ -1,0 +1,6 @@
+{
+  "name": "SECRET VAULT",
+  "description": "Smart private Android launcher with real widget hosting, encrypted app vault, three-tap stealth access, intruder detection, and deep AMOLED customization by Camal Məmmədzadə.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">SECRET VAULT</string>
+    <string name="media_listener_label">SECRET VAULT Media Controls</string>
+    <string name="developer_name">Camal Məmmədzadə</string>
+    <string name="app_version_label">1.0</string>
+    <string name="platform_label">Android</string>
+    <string name="search_apps_hint">Search applications…</string>
+    <string name="vault_title">Private Vault</string>
+    <string name="vault_pin_create_title">Create Vault PIN</string>
+    <string name="vault_pin_confirm_title">Confirm Vault PIN</string>
+    <string name="vault_pin_enter_title">Unlock Secret Vault</string>
+    <string name="vault_pin_change_current">Enter Current PIN</string>
+    <string name="vault_pin_change_new">Enter New PIN</string>
+    <string name="vault_pin_recovery_title">Recovery Code</string>
+    <string name="vault_limitation_note">Hiding an app removes it from SECRET VAULT\'s home screen and app drawer. It does not uninstall the app or remove it from Android Settings or other launchers.</string>
+    <string name="camera_permission_rationale">Camera permission is only used when you explicitly open the visible intruder capture screen after consecutive failed PIN attempts. Nothing is ever captured silently in the background.</string>
+    <string name="settings_title">Settings</string>
+    <string name="notes_title">Quick Notes</string>
+    <string name="widgets_title">Widget Manager</string>
+    <string name="about_title">About</string>
+    <string name="app_drawer_title">App Drawer</string>
+    <string name="default_launcher_title">Default Launcher</string>
+    <string name="empty_vault_message">No hidden apps yet. Add apps from the selector below to move them into your protected vault.</string>
+    <string name="empty_notes_message">No notes yet. Tap the + button to create a private local note.</string>
+    <string name="empty_security_events">No security events recorded.</string>
+    <string name="no_media_active">No active media session</string>
+</resources>
